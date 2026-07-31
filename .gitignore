@@ -1,0 +1,16 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Local overrides (if you ever split out machine-specific settings)
+config.local.yaml
+
+# OS/editor
+.vscode/
+Thumbs.db

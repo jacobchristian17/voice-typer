@@ -1,0 +1,18 @@
+# Voice Typer configuration
+
+# Whisper model: distil-large-v3 (fast, near large-v3 accuracy) or medium.en
+model_size: distil-large-v3
+device: cuda
+compute_type: int8_float16
+
+# Hotkey: hold to record. Uses pynput key names (e.g. "ctrl_r", "f9").
+hotkey: ctrl_r
+mode: push_to_talk   # push_to_talk | toggle
+
+# VAD aggressiveness 0-3 (higher = more aggressive filtering of non-speech)
+vad_aggressiveness: 2
+
+# Typing speed (seconds between simulated keystrokes; 0 = as fast as possible)
+type_delay: 0.03
+
+sample_rate: 16000
